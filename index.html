@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gift Aaka’s portfolio showcasing web development, IT support, website management, information systems and data analytics." />
+  <meta name="theme-color" content="#11100e" />
+  <meta property="og:title" content="Aaka Gift — Technology & Digital Portfolio" />
+  <meta property="og:description" content="Thoughtful digital experiences, reliable technology and data-informed solutions." />
+  <meta property="og:type" content="website" />
+  <title>Aaka Gift | Technology Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Go to homepage"><span class="brand-mark">BG.</span><span>Black<span class="gold">Gold</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#journey">Journey</a><a href="#services">Services</a><a href="#journal">Journal</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle colour theme" title="Toggle theme">☼</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line">
+        </span> DIGITAL CREATIVITY · TECHNOLOGY · IMPACT</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Aaka Gift<span class="gold">.</span></h1>
+        <div class="role-line">I work at the intersection of <span id="rotatingRole">technology & creativity</span><span class="typing-cursor">|</span></div>
+        <p class="hero-description">I create thoughtful digital experiences, solve technology challenges and turn information into useful insights. Welcome to my corner of the digital world.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-outline" href="assets/Gift Aaka IT Support .pdf" download>Download CV <span>↓</span></a></div>
+        <div class="hero-socials"><span>FIND ME HERE</span>
+          <a href="https://linkedin.com/in/gift-aaka" aria-label="LinkedIn">in</a>
+          <a href="https://github.com/GS-DataDoc-Hub" aria-label="GitHub">⌘</a>
+          <a href="mailto:giftaaka@gmail.com" aria-label="Email">✉</a></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="portrait-frame"><div class="portrait-placeholder"><img src="assets/388669.jpg" alt="Gift Robinson Aaka" class="portrait-image"/><span class="portrait-spark">✳</span>
+        <span class="portrait-note">TECHNOLOGY<br>CREATIVITY · IMPACT</span></div><div class="frame-corner corner-tl"></div><div class="frame-corner corner-br"></div></div>
+        <div class="floating-note note-top"><span class="note-icon">✦</span><span>Curious mind.<br><b>Creative solutions.</b></span></div>
+        <div class="floating-note note-bottom"><span class="availability-dot"></span><span>Open to opportunities<br><b>Remote · Freelance</b></span></div>
+        <div class="visual-caption">PORTFOLIO / 2026</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><i></i></a>
+    </section>
+
+    <section class="about section section-pad" id="about">
+      <div class="section-kicker reveal">01 / A LITTLE ABOUT ME</div>
+      <div class="about-grid">
+        <div class="about-heading reveal"><h2>Making technology<br>feel <em>human.</em></h2><div class="gold-rule"></div><p class="side-note">A little curiosity can lead to something extraordinary.</p></div>
+        <div class="about-content reveal"><p class="lead">I'm a technology enthusiast who enjoys bringing ideas to life through practical digital solutions.</p><p>My interests span frontend development, IT support, website management and data analytics. I enjoy learning how things work, finding ways to make them better and creating experiences that are useful, clear and easy to navigate.</p><p>This portfolio is a collection of projects, skills and experiences that reflect my growth. I'm always open to meaningful collaborations, learning opportunities and new challenges.</p>
+          <div class="about-facts"><div><span class="fact-number">01</span><b>Creative thinking</b><small>Ideas shaped with intention</small></div><div><span class="fact-number">02</span><b>Continuous learning</b><small>Always exploring what's next</small></div><div><span class="fact-number">03</span><b>Practical impact</b><small>Solutions that serve people</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section section-pad" id="skills">
+      <div class="section-top reveal"><div><div class="section-kicker">02 / WHAT I BRING</div><h2>My areas of <em>expertise.</em></h2></div><p>A growing toolkit for building, supporting and improving digital experiences.</p></div>
+      <div class="filter-row skill-filters reveal" role="group" aria-label="Filter skills"><button class="filter-btn active" data-skill="all">All skills</button><button class="filter-btn" data-skill="development">Development</button><button class="filter-btn" data-skill="data">Data</button><button class="filter-btn" data-skill="it">IT & web</button></div>
+      <div class="skills-grid" id="skillsGrid">
+        <article class="skill-card reveal" data-category="development"><span class="skill-icon">⌘</span><h3>Frontend development</h3><p>Building responsive, accessible interfaces with clean structure and thoughtful visual details.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+        <article class="skill-card reveal" data-category="development"><span class="skill-icon">⌁</span><h3>Backend & databases</h3><p>Learning and building the foundations that make web applications work reliably.</p><div class="tag-list"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>REST APIs</span></div></article>
+        <article class="skill-card reveal" data-category="data"><span class="skill-icon">▥</span><h3>Data analytics</h3><p>Organising, exploring and presenting information to support clearer decisions.</p><div class="tag-list"><span>Excel</span><span>Python</span><span>Power BI</span><span>Visualisation</span></div></article>
+        <article class="skill-card reveal" data-category="it"><span class="skill-icon">✳</span><h3>IT support</h3><p>Helping users resolve technical issues and keeping everyday technology working.</p><div class="tag-list"><span>Troubleshooting</span><span>Installation</span><span>Documentation</span></div></article>
+        <article class="skill-card reveal" data-category="it"><span class="skill-icon">◈</span><h3>Website management</h3><p>Maintaining website content, reviewing performance and supporting ongoing improvements.</p><div class="tag-list"><span>CMS</span><span>SEO basics</span><span>Performance</span><span>Git</span></div></article>
+        <article class="skill-card reveal" data-category="development"><span class="skill-icon">✎</span><h3>Technical communication</h3><p>Turning technical processes into clear documentation, guides and useful information.</p><div class="tag-list"><span>Documentation</span><span>Research</span><span>Technical writing</span></div></article>
+      </div>
+    </section>
+
+   
+<section class="projects section section-pad" id="projects">
+
+  <div class="section-top reveal">
+    <div>
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <h2>Ideas into <em>reality.</em></h2>
+    </div>
+    <p>A selection of projects and experiments.</p>
+  </div>
+
+  <!-- PROJECT FILTERS -->
+  <div class="filter-row project-filters reveal"
+       role="group"
+       aria-label="Filter projects">
+
+    <button class="filter-btn active" data-project="all">All projects</button>
+    <button class="filter-btn" data-project="systems">Information systems</button>
+    <button class="filter-btn" data-project="data">Data analytics</button>
+
+  </div>
+
+  <div class="projects-grid" id="projectsGrid">
+
+    <!-- PROJECT 1: EMPLOYEE PERFORMANCE MANAGEMENT SYSTEM -->
+    <article class="project-card project-large reveal"
+             data-category="systems">
+
+      <a class="project-image"
+         href="assets/Screenshot 2026-12-07 153925.jpg"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View Employee Performance Management System login page screenshot">
+
+        <img
+          src="assets/Screenshot 2026-12-07 145411.jpg"
+          alt="Employee Performance Management System HR dashboards interface"
+          loading="lazy"
+        />
+
+        <span class="art-label">CASE STUDY / 01</span>
+        <span class="project-arrow">↗</span>
+
+      </a>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">SYSTEM DEVELOPMENT</span>
+
+          <h3>Employee Performance Management System</h3>
+
+          <p>
+            A web-based system developed to manage employee
+            performance records and support organisational
+            performance tracking.
+          </p>
+        </div>
+
+        <a class="text-link"
+           href="https://github.com/GS-DataDoc-Hub"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub profile ↗
+        </a>
+      </div>
+
+      <div class="tag-list">
+        <span>Frontend</span>
+        <span>Backend</span>
+        <span>Database</span>
+      </div>
+
+    </article>
+
+
+    <!-- PROJECT 2: POLITICAL PARTY MANAGEMENT INFORMATION SYSTEM -->
+    <article class="project-card reveal"
+             data-category="systems">
+
+      <div class="project-image project-art art-two network-project-visual"
+           role="img"
+           aria-label="Abstract network illustration representing a political party management information system">
+        <span class="art-label">CASE STUDY / 02</span>
+        <div class="network-art" aria-hidden="true">
+          <i></i><b></b><em></em>
+          <span>PARTY MIS</span>
+          <small>MEMBERSHIP · STRUCTURES · DATA</small>
+        </div>
+        <span class="project-arrow" aria-hidden="true">↗</span>
+      </div>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">INFORMATION SYSTEM</span>
+
+          <h3>Political Party Management Information System</h3>
+
+          <p>
+            A management information system concept for organising
+            party membership, leadership structures and grassroots
+            organisational information.
+          </p>
+        </div>
+
+        <a class="text-link"
+           href="https://github.com/GS-DataDoc-Hub"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub profile ↗
+        </a>
+      </div>
+
+      <div class="tag-list">
+        <span>Membership Management</span>
+        <span>Role-Based Access</span>
+        <span>PostgreSQL</span>
+      </div>
+
+    </article>
+
+
+    <!-- PROJECT 3: DATA ANALYTICS -->
+    <article class="project-card reveal"
+             data-category="data">
+
+      <a class="project-image"
+         href="assets/dashboard.webp"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View Data Analytics project screenshot">
+
+        <img
+          src="assets/dashboard.webp"
+          alt="Data Exploration and Visualisation project"
+          loading="lazy"
+        />
+
+        <span class="art-label">CASE STUDY / 03</span>
+        <span class="project-arrow">↗</span>
+
+      </a>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">DATA ANALYTICS</span>
+
+          <h3>Data Exploration & Visualisation</h3>
+
+          <p>
+            An analytical project exploring how raw information
+            can be transformed into clear and useful insights.
+          </p>
+        </div>
+
+        <a class="text-link"
+           href="https://www.datascienceportfol.io/giftaaka"
+           target="_blank"
+           rel="noopener noreferrer">
+          View datascienceportfolio ↗
+        </a>
+      </div>
+
+      <div class="tag-list">
+        <span>Data Analysis</span>
+        <span>Excel</span>
+        <span>power BI</span>
+        <span>Visualisation</span>
+      </div>
+
+    </article>
+
+  </div>
+
+  <div class="project-note" id="project-details">
+    <span>✦</span>
+    Each project reflects my learning, practical experience
+    and approach to solving problems with technology.
+  </div>
+
+</section>
+
+    <section class="services section section-pad" id="services">
+      <div class="section-top reveal"><div><div class="section-kicker">04 / HOW I CAN HELP</div><h2>Skills with a <em>purpose.</em></h2></div><p>Practical support for individuals, teams and businesses looking to make technology work better.</p></div>
+      <div class="services-list">
+        <article class="service-row reveal"><span class="service-no">01</span><div><h3>Website design & frontend development</h3><p>Responsive websites and clean user interfaces designed around your goals.</p></div><span class="service-symbol">↗</span></article>
+        <article class="service-row reveal"><span class="service-no">02</span><div><h3>Website management & maintenance</h3><p>Content updates, routine checks, performance reviews and ongoing website care.</p></div><span class="service-symbol">↗</span></article>
+        <article class="service-row reveal"><span class="service-no">03</span><div><h3>IT support & troubleshooting</h3><p>Friendly technical assistance, software installation and practical issue resolution.</p></div><span class="service-symbol">↗</span></article>
+        <article class="service-row reveal"><span class="service-no">04</span><div><h3>Data analysis & visualisation</h3><p>Data organisation, exploratory analysis, reports and understandable dashboards.</p></div><span class="service-symbol">↗</span></article>
+        <article class="service-row reveal"><span class="service-no">05</span><div><h3>Technical documentation</h3><p>Clear user guides, process documentation and structured technical writing.</p></div><span class="service-symbol">↗</span></article>
+      </div>
+    </section>
+
+    
+<section class="journey section section-pad" id="journey">
+
+  <div class="section-kicker reveal">
+    05 / THE JOURNEY SO FAR
+  </div>
+
+  <div class="section-top reveal">
+    <div>
+      <h2>Growing with <em>intention.</em></h2>
+    </div>
+    <p>
+      Every experience, lesson and opportunity has contributed
+      to the technology professional I am becoming.
+    </p>
+  </div>
+
+  <div class="timeline">
+
+    <article class="timeline-item reveal">
+      <span class="timeline-date">2026</span>
+      <div>
+        <span class="timeline-dot"></span>
+        <h3>B.Tech. Management and Information Technology</h3>
+        <p>
+          Abubakar Tafawa Balewa University (ATBU).
+          Graduated with Second Class Honours (Upper Division).
+        </p>
+        <small>EDUCATION</small>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <span class="timeline-date">2024–2025</span>
+      <div>
+        <span class="timeline-dot"></span>
+        <h3>IT Support & Website Management Intern</h3>
+        <p>
+          WEAM & Company Limited. Supported day-to-day IT operations,
+          website updates and management, software installation,
+          troubleshooting and ICT-related documentation.
+        </p>
+        <small>PROFESSIONAL EXPERIENCE</small>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <span class="timeline-date">ONGOING</span>
+      <div>
+        <span class="timeline-dot"></span>
+        <h3>Continuous Learning & Project Development</h3>
+        <p>
+          Building practical projects and continuing to develop skills
+          across frontend development, information systems, data analytics
+          and IT support.
+        </p>
+        <small>PROFESSIONAL DEVELOPMENT</small>
+      </div>
+    </article>
+
+  </div>
+
+
+  <!-- AWARD HIGHLIGHT -->
+  <div class="cert-strip reveal">
+
+    <div>
+      <span class="section-kicker">RECOGNITION & ACHIEVEMENTS</span>
+
+      <h3>Techie of the Year — 2026</h3>
+
+      <p>
+        Recognised as Techie of the Year at my FYB Faculty Dinner.
+        A memorable milestone in my academic and technology journey.
+      </p>
+    </div>
+
+    <a href="#credentials" class="text-link">
+      Explore my credentials ↗
+    </a>
+
+  </div>
+
+</section>
+
+ 
+<section class="credentials section section-pad" id="credentials">
+
+  <div class="section-top reveal">
+    <div>
+      <div class="section-kicker">06 / PROOF OF GROWTH</div>
+      <h2>Credentials & <em>recognition.</em></h2>
+    </div>
+    <p>
+      A collection of qualifications, certifications,
+      awards and milestones from my professional journey.
+    </p>
+  </div>
+
+  <div class="credentials-intro reveal">
+    <span class="credential-seal">✦</span>
+    <div>
+      <b>Learning, milestones & recognition</b>
+      <p>
+        Every achievement represents a step in my journey
+        of learning, growth and professional development.
+      </p>
+    </div>
+  </div>
+
+  <!-- CREDENTIAL FILTERS -->
+  <div class="filter-row credential-filters reveal"
+       role="group"
+       aria-label="Filter credentials">
+
+    <button class="filter-btn active" data-credential="all">
+      All credentials
+    </button>
+
+    <button class="filter-btn" data-credential="certification">
+      Certifications
+    </button>
+
+    <button class="filter-btn" data-credential="award">
+      Awards
+    </button>
+
+    <button class="filter-btn" data-credential="education">
+      Academic
+    </button>
+
+    <button class="filter-btn" data-credential="training">
+      Training
+    </button>
+
+  </div>
+
+
+  <div class="credentials-grid" id="credentialsGrid">
+
+    <!-- CREDENTIAL 1: TECHIE OF THE YEAR -->
+    <article class="credential-card reveal"
+             data-credential-category="award">
+
+      <a class="credential-image"
+         href="assets/TECHIE AWARD.jpeg"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View Techie of the Year award">
+
+        <img
+          src="assets/TECHIE AWARD.jpeg"
+          alt="Techie of the Year award certificate, 2026"
+          loading="lazy"
+        />
+
+        <span class="credential-image-label">VIEW DOCUMENT ↗</span>
+      </a>
+
+      <div class="credential-info">
+
+        <div class="credential-meta">
+          AWARD <span>01</span>
+        </div>
+
+        <h3>Techie of the Year — 2026</h3>
+
+        <p>FYB Faculty Dinner · 2026</p>
+
+        <div class="credential-description">
+          Recognised for my interest and contribution
+          to technology during my faculty's final-year
+          dinner celebration.
+        </div>
+
+      </div>
+    </article>
+
+    <!-- CREDENTIAL 2: NIFES RECOGNITION -->
+    <article class="credential-card reveal"
+             data-credential-category="award">
+      <a class="credential-image"
+         href="assets/NIFES CERT.jpeg"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View NIFES Certificate of Recognition">
+        <img
+          src="assets/NIFES CERT.jpeg"
+          alt="Certificate of Recognition issued by NIFES"
+          loading="lazy"
+        />
+        <span class="credential-image-label">VIEW DOCUMENT ↗</span>
+      </a>
+      <div class="credential-info">
+        <div class="credential-meta">RECOGNITION <span>02</span></div>
+        <h3>Certificate of Recognition</h3>
+        <p>Nigeria Fellowship of Evangelical Students (NIFES)</p>
+        <div class="credential-description">
+          A certificate of recognition issued by NIFES.
+        </div>
+      </div>
+    </article>
+
+    <!-- CREDENTIAL 2: ACADEMIC QUALIFICATION -->
+    <article class="credential-card reveal"
+             data-credential-category="education">
+
+      <a class="credential-image"
+         href="assets/Statement of Result.jpeg"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View Management and Information Technology academic document">
+
+        <img
+          src="assets/Statement of Result.jpeg"
+          alt="Management and Information Technology academic certificate"
+          loading="lazy"
+        />
+
+        <span class="credential-image-label">VIEW DOCUMENT ↗</span>
+      </a>
+
+      <div class="credential-info">
+
+        <div class="credential-meta">
+          ACADEMIC <span>03</span>
+        </div>
+
+        <h3>B.Tech. Management and Information Technology</h3>
+
+        <p>Abubakar Tafawa Balewa University · 2026</p>
+
+        <div class="credential-description">
+          Graduated from Abubakar Tafawa Balewa University
+          with Second Class Honours (Upper Division).
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- CREDENTIAL 3: DATA ANALYTICS -->
+    <article class="credential-card reveal"
+             data-credential-category="certification">
+
+      <a class="credential-image"
+         href="assets/Data Analytics Cert.jpeg"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View Data Analytics certificate">
+
+        <img
+          src="assets/Data Analytics Cert.jpeg"
+          alt="Data Analytics certificate"
+          loading="lazy"
+        />
+
+        <span class="credential-image-label">VIEW DOCUMENT ↗</span>
+      </a>
+
+      <div class="credential-info">
+
+        <div class="credential-meta">
+          CERTIFICATION <span>04</span>
+        </div>
+
+        <h3>Certificate in Data Analytics</h3>
+
+        <p>Vephla University · 2024</p>
+
+        <div class="credential-description">
+          Completed practical training in data analytics, developed
+  skills in data collection, cleaning, analysis and
+  interpretation. Gained experience working with data to
+  identify patterns, generate insights and support
+  evidence-based decision-making.
+        </div>
+
+      </div>
+    </article>
+
+
+   
+  </div>
+
+  <p class="credential-note">
+    <span>✦</span>
+    Each document represents a milestone in my continuous
+    learning and professional development.
+  </p>
+
+</section>
+
+
+
+    <section class="journal section section-pad" id="journal">
+      <div class="section-top reveal"><div><div class="section-kicker">07 / NOTES & IDEAS</div><h2>The learning <em>journal.</em></h2></div><p>Short reflections, tutorials and lessons from the things I'm building and learning.</p></div>
+      <div class="journal-tools reveal"><label class="search-box"><span>⌕</span><input type="search" id="journalSearch" placeholder="Search articles..." aria-label="Search journal articles"></label><span class="journal-hint">A SPACE FOR IDEAS, NOTES & DISCOVERIES</span></div>
+      <div class="journal-grid" id="journalGrid">
+        <article class="journal-card reveal" data-search="responsive design frontend web"><div class="journal-art journal-art-one"><span>01 / DESIGN</span><b>Less, but<br><em>better.</em></b></div><div class="journal-meta">DESIGN · 5 MIN READ</div><h3>What makes a website feel effortless?</h3><p>A few thoughts on clarity, consistency and designing for real people.</p><a href="#contact" class="text-link">Read article ↗</a></article>
+        <article class="journal-card reveal" data-search="learning development coding career"><div class="journal-art journal-art-two"><span>02 / LEARNING</span><b>Keep<br><em>building.</em></b></div><div class="journal-meta">DEVELOPMENT · 4 MIN READ</div><h3>Learning by building: my approach</h3><p>Why small projects, curiosity and consistent practice matter.</p><a href="#contact" class="text-link">Read article ↗</a></article>
+        <article class="journal-card reveal" data-search="data analytics insights visualisation"><div class="journal-art journal-art-three"><span>03 / DATA</span><b>Beyond<br><em>numbers.</em></b></div><div class="journal-meta">DATA · 6 MIN READ</div><h3>Turning information into insight</h3><p>How thoughtful analysis can make complex information easier to use.</p><a href="#contact" class="text-link">Read article ↗</a></article>
+      </div><p class="empty-state" id="journalEmpty" hidden>No matching articles found.</p>
+    </section>
+
+    <section class="contact section section-pad" id="contact">
+      <div class="contact-grid"><div class="contact-copy reveal"><div class="section-kicker">08 / YOUR NEXT IDEA STARTS HERE</div><h2>Let's make<br>something <em>meaningful.</em></h2><p>Have a role, project, collaboration or question in mind? I'd love to hear from you.</p><div class="contact-links"><a href="mailto:giftaaka@gmail.com"><span>EMAIL</span>giftaaka@gmail.com ↗</a><a href="https://linkedin.com/in/gift-aaka" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span>linkedin.com/in/gift-aaka ↗</a><a href="https://github.com/GS-DataDoc-Hub" target="_blank" rel="noopener noreferrer"><span>GITHUB</span>github.com/GS-DataDoc-Hub ↗</a></div></div>
+        <form class="contact-form reveal" id="contactForm"><div class="form-heading"><span>01 — SAY HELLO</span><span class="availability"><i></i> OPEN TO OPPORTUNITIES</span></div><label>Your name<input type="text" name="name" placeholder="How should I address you?" required></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label><label>What would you like to discuss?<select name="subject"><option>Job opportunity</option><option>Website / development project</option><option>IT support</option><option>Data analytics</option><option>Collaboration</option><option>Something else</option></select></label><label>Your message<textarea name="message" rows="4" placeholder="Tell me a little about it..." required></textarea></label><button class="btn btn-gold form-submit" type="submit">Send message <span>↗</span></button><p class="form-feedback" id="formFeedback" role="status">This form opens your email app to send the message.</p></form>
+      </div>
+    </section>
+
+    <section class="closing section"><div class="closing-star">✳</div><p>THANK YOU FOR BEING HERE</p><h2>Stay curious.<br><em>Keep creating.</em></h2><a href="#top" class="back-top">BACK TO TOP ↑</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">BG.</span><span>Black<span class="gold">Gold</span></span></a><p>Designed with intention · © <span id="year"></span> BlackGold (Aaka Gift)</p><div><a href="#about">ABOUT</a><a href="#projects">WORK</a><a href="#credentials">CREDENTIALS</a><a href="#contact">CONTACT</a></div></footer>
+  <button class="assistant-launch" id="assistantLaunch" aria-label="Open portfolio guide">✦</button>
+  <aside class="assistant-panel" id="assistantPanel" aria-label="Portfolio guide" hidden><div class="assistant-head"><div><span class="assistant-dot"></span> PORTFOLIO GUIDE<small>Here to help you explore</small></div><button id="assistantClose" aria-label="Close guide">×</button></div><div class="assistant-body" id="assistantBody"><p class="assistant-message">Hello! I'm a little guide to this portfolio. Choose a topic to explore.</p></div><div class="assistant-choices"><button data-answer="Projects are in the Selected Work section. Each card can be updated with a project description, technology tags, screenshots and links to a live demo or source repository.">Explore projects</button><button data-answer="The Expertise section groups skills into development, data, and IT & website management. Edit the labels and descriptions to match your real experience.">View skills</button><button data-answer="Use the contact details and form in the Let's Talk section to reach out. Replace the sample email and social profile links first.">Contact details</button></div></aside>
+  <script src="script.js"></script>
+</body>
+</html>
